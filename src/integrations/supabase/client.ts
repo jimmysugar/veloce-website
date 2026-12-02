@@ -49,7 +49,7 @@ function createSupabaseFetch(supabaseUrl: string, supabaseKey: string): typeof f
 function createSupabaseClient() {
   // Use import.meta.env for client-side (Vite build-time replacement)
   // Fall back to process.env for SSR (server-side rendering)
-  const SUPABASE_URL = "https://bhliyeeodznolcjehry.supabase.co";
+  const SUPABASE_URL = "https://bhliyeeodznzolcjehry.supabase.co";
 const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_UWVg7JijE-pQi47-mdKt3w_XTFj7up8";
 
   if (!SUPABASE_URL || !SUPABASE_PUBLISHABLE_KEY) {
